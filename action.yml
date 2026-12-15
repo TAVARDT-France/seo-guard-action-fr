@@ -1,0 +1,21 @@
+name: 'TAVARDT France SEO Guard Action'
+description: 'Prévention automatisée des régressions SEO en CI/CD. Audite les pages HTML générées pour détecter noindex accidentel, canonicals, titres, méta-descriptions, alt et schema.'
+author: 'TAVARDT France'
+
+branding:
+  icon: 'shield'
+  color: 'blue'
+
+inputs:
+  html-dir:
+    description: 'Chemin du répertoire contenant les fichiers HTML exportés/compilés (ex. : ./out, ./dist, ./build)'
+    required: false
+    default: './out'
+  fail-on-error:
+    description: 'Bloquer le pipeline CI/CD si des erreurs SEO critiques sont détectées'
+    required: false
+    default: 'true'
+
+runs:
+  using: 'node20'
+  main: 'guard.js'
