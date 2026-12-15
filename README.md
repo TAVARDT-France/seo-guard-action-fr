@@ -1,4 +1,10 @@
-# TAVARDT France SEO Guard Action : Prévention des Régressions SEO en CI/CD
+<p align="center">
+  <a href="https://tools.tavardt.com/fr/analyseur-balises-meta-seo/">
+    <img src="https://ag.tavardt.com/img/tavardt-banner.png" alt="TAVARDT" width="1024" />
+  </a>
+</p>
+
+# SEO Guard Action : Prévention des Régressions SEO en CI/CD
 
 [![Technical Audit](https://img.shields.io/badge/TAVARDT-Diagnostic%20Technique-5b3cf5.svg)](https://tools.tavardt.com/fr/analyseur-balises-meta-seo/)
 [![Node.js](https://img.shields.io/badge/Node.js-20%2B-339933.svg)](https://nodejs.org/)
@@ -105,4 +111,4 @@ Publié sous Licence MIT. Consultez [LICENSE](LICENSE) pour plus de détails.
 
 ***
 
-© 2026 TAVARDT France. Tous droits réservés.
+© 2026 TAVARDT. Tous droits réservés.
